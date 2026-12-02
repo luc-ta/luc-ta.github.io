@@ -24,6 +24,8 @@ _On medial Latin quandles and affine modules._ To appear in the Canadian Mathema
 
 _Distinguishing power of 4-Legendrian permutation racks,_ with Peyton Phinehas Wood. International Journal of Mathematics **38** (2027), no. 1, Paper no. 2650081, doi:10.1142/S0129167X26500813. \[[journal](https://doi.org/10.1142/S0129167X26500813)\] \[[arXiv](https://arxiv.org/abs/2510.26619)\]
 
+_Idempotents, automorphism groups, and commutator widths of quandle algebras,_ with Birama Sangare. To appear in the Journal of Algebra and its Applications. 17 pages. [arXiv:2608.01550](https://arxiv.org/abs/2608.01550) 
+
 _Good involutions of twisted conjugation subquandles and Alexander quandles._ To appear in Communications in Algebra, doi:10.1080/00927872.2026.2643415. 17 pages. \[[journal](https://doi.org/10.1080/00927872.2026.2643415)\] \[[arXiv](https://arxiv.org/abs/2508.16772)\] 
 
 _Classification and structure of generalized Legendrian racks._ To appear in Beiträge zur Algebra und Geometrie, doi:10.1007/s13366-026-00864-8. 31 pages. \[[journal](https://doi.org/10.1007/s13366-026-00864-8)\] \[[arXiv](https://arxiv.org/abs/2504.12671)\]
@@ -38,11 +40,11 @@ _Bounds on the mosaic number of Legendrian knots_, with Margaret Kipe, Samantha 
 
 **Preprints**
 
+_Affine post-group schemes and post-Lie algebras,_ with Jiefeng Liu and Jiayao Ma. [arXiv:2611.38019](https://arxiv.org/abs/2611.38019), 2026. 29 pages.
+
 _The zero divisor and augmentation conjectures for medial quandle rings._ [arXiv:2610.20306](https://arxiv.org/abs/2610.20306), 2026. 12 pages.
 
 _Fourier analysis and idempotents in quandle algebras,_ with Mohamed Elhamdadi and Bryce Virgin. [arXiv:2609.03799](https://arxiv.org/abs/2609.03799), 2026. 12 pages.
-
-_Idempotents, automorphism groups, and commutator widths of quandle algebras,_ with Birama Sangare. [arXiv:2608.01550](https://arxiv.org/abs/2608.01550), 2026. 17 pages.
 
 _Groups versus quandle-like invariants of 3-manifolds._ [arXiv:2509.24098](https://arxiv.org/abs/2509.24098), 2025. 11 pages.
 
