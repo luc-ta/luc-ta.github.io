@@ -24,7 +24,7 @@ _On medial Latin quandles and affine modules._ To appear in the Canadian Mathema
 
 _Distinguishing power of 4-Legendrian permutation racks,_ with Peyton Phinehas Wood. International Journal of Mathematics **38** (2027), no. 1, Paper no. 2650081, doi:10.1142/S0129167X26500813. \[[journal](https://doi.org/10.1142/S0129167X26500813)\] \[[arXiv](https://arxiv.org/abs/2510.26619)\]
 
-_Idempotents, automorphism groups, and commutator widths of quandle algebras,_ with Birama Sangare. To appear in the Journal of Algebra and its Applications. 17 pages. [arXiv:2608.01550](https://arxiv.org/abs/2608.01550) 
+_Idempotents, automorphism groups, and commutator widths of quandle algebras,_ with Birama Sangare. To appear in the Journal of Algebra and its Applications. 17 pages. \[[arXiv](https://arxiv.org/abs/2608.01550)\] 
 
 _Good involutions of twisted conjugation subquandles and Alexander quandles._ To appear in Communications in Algebra, doi:10.1080/00927872.2026.2643415. 17 pages. \[[journal](https://doi.org/10.1080/00927872.2026.2643415)\] \[[arXiv](https://arxiv.org/abs/2508.16772)\] 
 
