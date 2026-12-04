@@ -20,11 +20,11 @@ Publications
 
 _From affine algebraic racks to Leibniz algebras and Yang–Baxter operators._ Journal of Algebra **712** (2027), 55–100, doi:10.1016/j.jalgebra.2026.06.036. MR5105987. \[[journal](https://doi.org/10.1016/j.jalgebra.2026.06.036)\] \[[arXiv](https://arxiv.org/abs/2512.15909)\]
 
-_Distinguishing power of 4-Legendrian permutation racks,_ with Peyton Phinehas Wood. International Journal of Mathematics **38** (2027), no. 1, Paper no. 2650081, doi:10.1142/S0129167X26500813. \[[journal](https://doi.org/10.1142/S0129167X26500813)\] \[[arXiv](https://arxiv.org/abs/2510.26619)\]
+_Distinguishing power of 4-Legendrian permutation racks,_ with Peyton Phinehas Wood. International Journal of Mathematics **38** (2027), no. 1, Paper no. 2650081, doi:10.1142/S0129167X26500813. MR5160321. \[[journal](https://doi.org/10.1142/S0129167X26500813)\] \[[arXiv](https://arxiv.org/abs/2510.26619)\]
 
 _Idempotents, automorphism groups, and commutator widths of quandle algebras,_ with Birama Sangare. To appear in the Journal of Algebra and its Applications, doi:10.1142/S0219498828501307. 17 pages. \[[journal](https://doi.org/10.1142/S0219498828501307)\] \[[arXiv](https://arxiv.org/abs/2608.01550)\] 
 
-_On medial Latin quandles and affine modules._ To appear in the Canadian Mathematical Bulletin, doi:10.4153/S0008439526102306. 13 pages. \[[journal](https://doi.org/10.4153/s0008439526102306)\] \[[arXiv](https://arxiv.org/abs/2602.08875)\] 
+_On medial Latin quandles and affine modules._ To appear in the Canadian Mathematical Bulletin, doi:10.4153/S0008439526102306. MR5111045. 13 pages. \[[journal](https://doi.org/10.4153/s0008439526102306)\] \[[arXiv](https://arxiv.org/abs/2602.08875)\] 
 
 _Good involutions of twisted conjugation subquandles and Alexander quandles._ To appear in Communications in Algebra, doi:10.1080/00927872.2026.2643415. 17 pages. \[[journal](https://doi.org/10.1080/00927872.2026.2643415)\] \[[arXiv](https://arxiv.org/abs/2508.16772)\] 
 
